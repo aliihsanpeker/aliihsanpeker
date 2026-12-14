@@ -128,8 +128,12 @@ Web + mobile inventory platform managing device and consumable circulation via b
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aliihsanpeker&show_icons=true&hide_border=true&theme=tokyonight" alt="stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aliihsanpeker&layout=compact&hide_border=true&theme=tokyonight" alt="top langs"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=aliihsanpeker&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true&hide=issues,contribs" alt="stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aliihsanpeker&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="top langs"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aliihsanpeker&theme=tokyonight&hide_border=true" alt="streak"/>
 </p>
 
 ---
